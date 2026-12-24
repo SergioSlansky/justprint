@@ -46,6 +46,10 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 .mark svg{width:24px;height:24px}
 .brand{gap:var(--space-1)}
 @media(max-width:650px){.mark{width:24px;height:28px}.mark svg{width:24px;height:24px}}
+/* A lighter, integrated selected state for paper and orientation. */
+.size-btn.active,.seg button.active{background:#f2f2f2;border-color:#c4c4c4;box-shadow:none}
+.size-btn.active:hover:not(:disabled),.seg button.active:hover:not(:disabled){background:#eeeeee;border-color:#b8b8b8}
+.size-btn.active .paper-icon{border-color:#737373}
 </style>
 </head><body>
 <header><div class="brand"><span class="mark" aria-hidden="true"><!-- Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com/license/free (CC BY 4.0 icon license). Recolored for JustPrint. --><svg viewBox="0 0 448 512" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M160 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 64-64 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l96 0c17.7 0 32-14.3 32-32l0-96zM32 320c-17.7 0-32 14.3-32 32s14.3 32 32 32l64 0 0 64c0 17.7 14.3 32 32 32s32-14.3 32-32l0-96c0-17.7-14.3-32-32-32l-96 0zM352 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 96c0 17.7 14.3 32 32 32l96 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-64 0 0-64zM320 320c-17.7 0-32 14.3-32 32l0 96c0 17.7 14.3 32 32 32s32-14.3 32-32l0-64 64 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-96 0z"/></svg></span><div><div class="brand-name">JustPrint</div><div class="subtitle">Your photos. Ready to print.</div></div></div><div class="header-actions"><button id="newBtn" title="Clear image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 5v14M5 12h14"/></svg> <span class="new-text">New</span></button><button class="primary" id="exportTop" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"/></svg> Export JPEG</button></div></header>
